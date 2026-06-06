@@ -1,0 +1,21 @@
+{
+  "name": "uas-objek-3d",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "nodemon": "^3.1.14",
+    "three": "^0.184.0",
+    "three-orbitcontrols": "^2.110.2"
+  },
+  "devDependencies": {
+    "vite": "^8.0.16"
+  }
+}
